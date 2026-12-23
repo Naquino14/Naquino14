@@ -1,19 +1,19 @@
 # Welcome to my profile!
 
-Hey there! Im Nate, a CS student at Rochester Institute of Technology.
+Hey there! Im Nate, a CS graduate from Rochester Institute of Technology.
 
 I write primarily C/C++, C# and TypeScript code, but I want to learn more languages!
 
-I like embedded and algorithm development, oop, functional programming, learning new concepts, computers, and gaming.
+I really like embedded! I have been learning Zephyr RTOS for ~2 years now.  
 
 ### Shoot me an [E-Mail](mailto:naquino15@outlook.com)!
 
 ___
 
-### Check out the project im currently working on called `ND68`. 
-It is a keyboard PCB from scratch with augmented QMK firmware. It will support expansions for numerous features using I2C and SPI connectors, and also features per-key ARGB lighting. 
+### Check out the project im currently working on called `NEO-RVC2`. 
+Its a multitool for vehicles, and includes some fun features. 
 
-[Heres the repo.](https://github.com/Naquino14/ND68)
+[Heres the repo.](https://github.com/Naquino14/NEO-RVC2)
 
 ### Profile Stats
 [![Naquino14's github stats](https://github-stats-extended.vercel.app/api?username=naquino14&show_icons=true&theme=onedark)](https://github.com/stats-organization/github-stats-extended)
